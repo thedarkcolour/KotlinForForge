@@ -1,3 +1,7 @@
+## Kotlin for Forge 6.6.0
+- Now supports NeoForge 26.4
+- Updated to serialization 1.13.0
+
 ## Kotlin for Forge 6.5.0
 - Updated to Kotlin 2.4.21, serialization 1.12.0
 - Removed LexForge support

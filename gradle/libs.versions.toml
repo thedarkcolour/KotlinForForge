@@ -5,7 +5,7 @@
 # https://github.com/Kotlin/kotlinx.serialization
 kotlin = "2.4.21"
 coroutines = "1.11.0"
-serialization = "1.12.0"
+serialization = "1.13.0"
 
 # Misc
 neoforge = "26.3.0.7-beta"
