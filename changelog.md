@@ -1,3 +1,6 @@
+## Kotlin for Forge 5.14.0
+- Updated to Kotlin 2.5.0
+
 ## Kotlin for Forge 5.13.0
 - Updated to Kotlin 2.4.21, serialization 1.13.0
 
